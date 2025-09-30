@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jojoca Burger's - Os Melhores Hambúrgueres</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <div class="logo-container">
+                    <span class="logo-icon">🍔</span>
+                    <span class="logo-text">Jojoca Burger's</span>
+                </div>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active" data-section="home">Início</a>
+                <a href="#menu" class="nav-link" data-section="menu">Menu</a>
+                <a href="#about" class="nav-link" data-section="about">Sobre</a>
+                <a href="#contact" class="nav-link" data-section="contact">Contato</a>
+                <button class="cart-toggle" id="cartToggle">
+                    <span class="cart-icon">🛒</span>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+            </div>
+            <button class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">Os Melhores<br><span class="accent">Hambúrgueres</span><br>da Cidade</h1>
+                <p class="hero-description">Sabores únicos e ingredientes frescos em cada mordida. Experimente nossos hambúrgueres artesanais.</p>
+                <button class="cta-button" onclick="scrollToMenu()">Ver Menu</button>
+            </div>
+            <div class="hero-image">
+                <div class="burger-showcase">
+                    <img src="https://images.pexels.com/photos/1639557/pexels-photo-1639557.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Hambúrguer Especial" class="featured-burger">
+                    <div class="burger-details">
+                        <h3 class="burger-name">Jojoca Special</h3>
+                        <p class="burger-price">R$ 24,90</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <h2 class="section-title">Nosso Menu</h2>
+            <div class="menu-categories">
+                <button class="category-btn active" data-category="all">Todos</button>
+                <button class="category-btn" data-category="classic">Clássicos</button>
+                <button class="category-btn" data-category="special">Especiais</button>
+                <button class="category-btn" data-category="premium">Premium</button>
+            </div>
+            <div class="menu-grid" id="menuGrid">
+                <!-- Hambúrgueres Clássicos -->
+                <div class="menu-item" data-category="classic">
+                    <div class="menu-card">
+                        <img src="https://img.freepik.com/fotos-premium/hamburguer-classico-com-fundo-desfocado-saboroso-hamburguer-ou-cheeseburger-lanche-americano-fast-food_124507-10883.jpg?w=2000" alt="Big Classic" class="menu-image">
+                        <div class="menu-info">
+                            <h3 class="menu-name">Big Classic</h3>
+                            <p class="menu-description">Pão artesanal, carne 180g, queijo, alface, tomate</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">R$ 18,90</span>
+                                <button class="add-btn">Adicionar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="classic">
+                    <div class="menu-card">
+                        <img src="https://images.pexels.com/photos/1633578/pexels-photo-1633578.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Double Cheese" class="menu-image">
+                        <div class="menu-info">
+                            <h3 class="menu-name">Double Cheese</h3>
+                            <p class="menu-description">Duplo queijo cheddar, carne 160g, cebola caramelizada</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">R$ 21,90</span>
+                                <button class="add-btn">Adicionar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hambúrgueres Especiais -->
+                <div class="menu-item" data-category="special">
+                    <div class="menu-card">
+                        <img src="https://images.pexels.com/photos/1639557/pexels-photo-1639557.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Jojoca Special" class="menu-image">
+                        <div class="menu-info">
+                            <h3 class="menu-name">Jojoca Special</h3>
+                            <p class="menu-description">Nossa receita secreta com molho especial</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">R$ 24,90</span>
+                                <button class="add-btn">Adicionar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="special">
+                    <div class="menu-card">
+                        <img src="https://images.pexels.com/photos/3738730/pexels-photo-3738730.jpeg?auto=compress&cs=tinysrgb&w=400" alt="BBQ Bacon" class="menu-image">
+                        <div class="menu-info">
+                            <h3 class="menu-name">BBQ Bacon</h3>
+                            <p class="menu-description">Bacon crocante, molho BBQ artesanal, onion rings</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">R$ 26,90</span>
+                                <button class="add-btn">Adicionar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hambúrgueres Premium -->
+                <div class="menu-item" data-category="premium">
+                    <div class="menu-card premium-card">
+                        <img src="https://tse4.mm.bing.net/th/id/OIP.NJxtNnnUrb0GvtBDLWNPYwHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Gold Burger" class="menu-image">
+                        <div class="menu-info">
+                            <h3 class="menu-name">Gold Burger</h3>
+                            <p class="menu-description">Carne wagyu, queijo brie, rúcula, tomate seco</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">R$ 35,90</span>
+                                <button class="add-btn">Adicionar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="premium">
+                    <div class="menu-card premium-card">
+                        <img src="https://images.pexels.com/photos/3764353/pexels-photo-3764353.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Truffle Deluxe" class="menu-image">
+                        <div class="menu-info">
+                            <h3 class="menu-name">Truffle Deluxe</h3>
+                            <p class="menu-description">Trufa negra, queijo gruyère, cogumelos selvagens</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">R$ 42,90</span>
+                                <button class="add-btn">Adicionar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="classic">
+                    <div class="menu-card">
+                        <img src="https://images.pexels.com/photos/1600727/pexels-photo-1600727.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Veggie Burger" class="menu-image">
+                        <div class="menu-info">
+                            <h3 class="menu-name">Veggie Burger</h3>
+                            <p class="menu-description">Hambúrguer vegano, quinoa, lentilha, vegetais frescos</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">R$ 19,90</span>
+                                <button class="add-btn">Adicionar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="special">
+                    <div class="menu-card">
+                        <img src="https://images.pexels.com/photos/1199957/pexels-photo-1199957.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Spicy Mexican" class="menu-image">
+                        <div class="menu-info">
+                            <h3 class="menu-name">Spicy Mexican</h3>
+                            <p class="menu-description">Pimenta jalapeño, guacamole, queijo pepper jack</p>
+                            <div class="menu-footer">
+                                <span class="menu-price">R$ 23,90</span>
+                                <button class="add-btn">Adicionar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">Sobre o Jojoca Burger's</h2>
+                    <p class="about-description">
+                        Desde 2020, o Jojoca Burger's tem se dedicado a criar os melhores hambúrgueres artesanais da cidade. 
+                        Utilizamos apenas ingredientes frescos e de qualidade premium, carnes selecionadas e pães artesanais 
+                        feitos diariamente.
+                    </p>
+                    <p class="about-description">
+                        Nossa paixão pela gastronomia e pelo atendimento excepcional nos tornou referência em hambúrgueres 
+                        gourmet. Cada receita é desenvolvida com carinho e precisão para proporcionar uma experiência 
+                        gastronômica única.
+                    </p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <span class="stat-number">10,000+</span>
+                            <span class="stat-label">Clientes Satisfeitos</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Receitas Únicas</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">4.9</span>
+                            <span class="stat-label">Avaliação Média</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.pexels.com/photos/4253312/pexels-photo-4253312.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Nossa Cozinha">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Entre em Contato</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span class="contact-icon">📍</span>
+                        <div>
+                            <h3>Endereço</h3>
+                            <p>Rua Eu te amo JUJU me dá nota, 90<br>Alexandra - Pranaguá, PR</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📞</span>
+                        <div>
+                            <h3>Telefone</h3>
+                            <p>(41) 99163-8484</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">⏰</span>
+                        <div>
+                            <h3>Horário</h3>
+                            <p>Ter - Dom: 18h às 23h<br>Segunda: Fechado</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📧</span>
+                        <div>
+                            <h3>Email</h3>
+                            <p>contato@jojocaburgers.com.br</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Seu Nome" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Seu Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Seu Telefone">
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Sua Mensagem" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo-container">
+                        <span class="logo-icon">🍔</span>
+                        <span class="logo-text">Jojoca Burger's</span>
+                    </div>
+                    <p>Os melhores hambúrgueres artesanais da cidade</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Links Rápidos</h4>
+                    <a href="#home">Início</a>
+                    <a href="#menu">Menu</a>
+                    <a href="#about">Sobre</a>
+                    <a href="#contact">Contato</a>
+                </div>
+                <div class="footer-social">
+                    <h4>Siga-nos</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">📘</a>
+                        <a href="#" class="social-link">📷</a>
+                        <a href="#" class="social-link">🐦</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Jojoca Burger's. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shopping Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Seu Pedido</h3>
+            <button class="cart-close" id="cartClose">&times;</button>
+        </div>
+        <div class="cart-content">
+            <div class="cart-items" id="cartItems">
+                <div class="empty-cart">
+                    <span class="empty-icon">🛒</span>
+                    <p>Seu carrinho está vazio</p>
+                    <small>Adicione alguns hambúrgueres deliciosos!</small>
+                </div>
+            </div>
+            <div class="cart-footer" id="cartFooter" style="display: none;">
+                <div class="cart-summary">
+                    <div class="summary-row">
+                        <span>Subtotal:</span>
+                        <span id="cartSubtotal">R$ 0,00</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Taxa de entrega:</span>
+                        <span id="deliveryFee">R$ 5,00</span>
+                    </div>
+                    <div class="summary-row total">
+                        <span>Total:</span>
+                        <span id="cartTotal">R$ 0,00</span>
+                    </div>
+                </div>
+                <button class="checkout-btn" id="checkoutBtn">Finalizar Pedido</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div class="modal-overlay" id="checkoutModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Finalizar Pedido</h3>
+                <button class="modal-close" id="modalClose">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="checkout-steps">
+                    <div class="step active" data-step="1">
+                        <span class="step-number">1</span>
+                        <span class="step-title">Entrega</span>
+                    </div>
+                    <div class="step" data-step="2">
+                        <span class="step-number">2</span>
+                        <span class="step-title">Pagamento</span>
+                    </div>
+                    <div class="step" data-step="3">
+                        <span class="step-number">3</span>
+                        <span class="step-title">Confirmação</span>
+                    </div>
+                </div>
+
+                <!-- Step 1: Delivery Info -->
+                <div class="checkout-step" id="step1">
+                    <h4>Informações de Entrega</h4>
+                    <form id="deliveryForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" placeholder="Nome completo" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" placeholder="Telefone" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" placeholder="Endereço completo" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" placeholder="Bairro" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" placeholder="CEP" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Observações (opcional)" rows="3"></textarea>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Step 2: Payment -->
+                <div class="checkout-step" id="step2" style="display: none;">
+                    <h4>Forma de Pagamento</h4>
+                    <div class="payment-methods">
+                        <div class="payment-option">
+                            <input type="radio" id="pix" name="payment" value="pix" checked>
+                            <label for="pix">
+                                <span class="payment-icon">📱</span>
+                                <div>
+                                    <strong>PIX</strong>
+                                    <small>Pagamento instantâneo</small>
+                                </div>
+                            </label>
+                        </div>
+                        <div class="payment-option">
+                            <input type="radio" id="card" name="payment" value="card">
+                            <label for="card">
+                                <span class="payment-icon">💳</span>
+                                <div>
+                                    <strong>Cartão de Crédito</strong>
+                                    <small>Visa, Mastercard, Elo</small>
+                                </div>
+                            </label>
+                        </div>
+                        <div class="payment-option">
+                            <input type="radio" id="money" name="payment" value="money">
+                            <label for="money">
+                                <span class="payment-icon">💰</span>
+                                <div>
+                                    <strong>Dinheiro</strong>
+                                    <small>Pagamento na entrega</small>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="card-form" id="cardForm" style="display: none;">
+                        <div class="form-group">
+                            <input type="text" placeholder="Número do cartão" maxlength="19">
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" placeholder="MM/AA" maxlength="5">
+                            </div>
+                            <div class="form-group">
+                                <input type="text" placeholder="CVV" maxlength="3">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                    <div class="money-form" id="moneyForm" style="display: none;">
+                        <div class="form-group">
+                            <input type="number" placeholder="Troco para quanto? (opcional)" step="0.01">
+                        </div>
+                    </div>
+                </div>
+                            <input type="text" placeholder="Nome no cartão">
+                <!-- Step 3: Confirmation -->
+                <div class="checkout-step" id="step3" style="display: none;">
+                    <h4>Confirmação do Pedido</h4>
+                    <div class="order-summary">
+                        <div class="summary-items" id="summaryItems"></div>
+                        <div class="summary-total">
+                            <div class="summary-row">
+                                <span>Subtotal:</span>
+                                <span id="finalSubtotal">R$ 0,00</span>
+                            </div>
+                            <div class="summary-row">
+                                <span>Taxa de entrega:</span>
+                                <span>R$ 5,00</span>
+                            </div>
+                            <div class="summary-row total">
+                                <span>Total:</span>
+                                <span id="finalTotal">R$ 0,00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="delivery-info">
+                        <h5>Informações de Entrega</h5>
+                        <div id="deliveryDetails"></div>
+                    </div>
+                    <div class="payment-info">
+                        <h5>Forma de Pagamento</h5>
+                        <div id="paymentDetails"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn-secondary" id="prevStep" style="display: none;">Voltar</button>
+                <button class="btn-primary" id="nextStep">Continuar</button>
+                <button class="btn-success" id="confirmOrder" style="display: none;">Confirmar Pedido</button>
+            </div>
+        </div>
+    </div>
+                        </div>
+    <!-- Cart Overlay -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+                    </div>
+    <script src="script.js"></script>
+</body>
+</html>
